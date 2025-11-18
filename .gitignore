@@ -1,10 +1,10 @@
-target/
+target/*
+!target/apidocs/
 !.mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
 .kotlin
 
-!target/apidocs
 ### IntelliJ IDEA ###
 .idea/modules.xml
 .idea/jarRepositories.xml
